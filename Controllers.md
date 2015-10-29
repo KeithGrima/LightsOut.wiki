@@ -1,5 +1,7 @@
 ## LightMatrixController
 
+This class is used to generate and manipulate the array/matrix that is used to play the game.
+
 Functions 
 * GenerateMatrix
 * ValidateBoard

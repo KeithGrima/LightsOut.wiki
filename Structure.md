@@ -10,6 +10,6 @@ The Solution is broken down in two parts.
 
 ### LightsOut WindowsForms Project
 
-The LightsOut Project was seperated into controllers and models. This was done mainly to be able to build UnitTests on the methods used by the UI. In the controllers you will find all the methods used by the UI to manipulate the matrix. The only model in this project is TileButton, this object extends the Button Control so as to be able to keep the functions of a button and also be able to add 2 extra properties.
+The LightsOut Project was seperated into Controllers and Models. This was done mainly to be able to build UnitTests on the methods used by the UI. The only model in this project is TileButton, this object extends the Button Control so as to be able to keep the functions of a button and also be able to add 2 extra properties.
 
 ### UnitTests Library

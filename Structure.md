@@ -12,7 +12,7 @@ The Solution is broken down in two parts.
 
 The LightsOut Project was seperated into Controllers and Models. This was mainly done to seperate all the logic acting on the array from the UI class and to also be able to build UnitTests on most of the methods inside the LightMatrixController. 
 
-The only model found in this project is TileButton, this object extends the class Button so as to be able to keep the internal functions of a button while being able to add 2 extra properties. The properties mentioned are "xAxis" and "yAxis" which where used to identify what position the button click is at.
+The only model found in this project is TileButton, this object extends the class Button so as to be able to keep the internal functions of a button while being able to add 2 extra properties. The properties mentioned are "xAxis" and "yAxis" which where used to identify what position the button clicked is at.
 
 ### UnitTests Library
 

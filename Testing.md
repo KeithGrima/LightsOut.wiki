@@ -6,18 +6,18 @@ All the tests can be found in the LightsOutTest Class within the UnitTest Librar
 * LightsOutTest
 
 ### Tests Methods
-* TestCheckMatrixLength
-* TestMatrixForLitTiles
-* TestSetAllTrue
-* TestAddjacentTiles
-* TestValidateNonCompleteBoard
-* TestValidateCompleteBoard
-* TestGetCellValue
-* TestToggleCell
-* TestOutOfRangeToggle
-* TestAddjacentTileLimitOutOfRange
-* TestFinalClickUpperLeft
-* TestFinalClickLowerLeft
-* TestFinalClickLowerRight
-* TestFinalClickUpperRight
-* TestFinalClickCenter
+* LightsOutTest.TestCheckMatrixLength
+* LightsOutTest.TestMatrixForLitTiles
+* LightsOutTest.TestSetAllTrue
+* LightsOutTest.TestAddjacentTiles
+* LightsOutTest.TestValidateNonCompleteBoard
+* LightsOutTest.TestValidateCompleteBoard
+* LightsOutTest.TestGetCellValue
+* LightsOutTest.TestToggleCell
+* LightsOutTest.TestOutOfRangeToggle
+* LightsOutTest.TestAddjacentTileLimitOutOfRange
+* LightsOutTest.TestFinalClickUpperLeft
+* LightsOutTest.TestFinalClickLowerLeft
+* LightsOutTest.TestFinalClickLowerRight
+* LightsOutTest.TestFinalClickUpperRight
+* LightsOutTest.TestFinalClickCenter

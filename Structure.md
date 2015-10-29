@@ -1,8 +1,8 @@
 ## Project Structure
 
-The Project has been built using WindowsForms, the tiles have been simulated using Buttons which have been inserted in a TableLayoutPanel. The TLP made it easier locating controls since it simulates a table with rows and columns, having controls inserted as cells. To manage the matrix the project was built upon a 2d array since its quite fast iterate through and array.
+The Project has been built using WindowsForms, the tiles have been simulated using Buttons where inserted in a TableLayoutPanel to simulate a grid. The TLP made it easier locating controls since it acts as a table with rows and columns, having controls inserted as cells. To manage the matrix the project was built using a 2 dimensional to keep track of which nodes are active, the other reason is that its quite fast to iterate through and array.
 
-The Solution is broken down in 2 parts. 
+The Solution is broken down in two parts. 
 * LightsOut - WindowsForm Project
 * UnitTests - Testing Library with Test Classes
 
